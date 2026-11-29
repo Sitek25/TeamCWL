@@ -1,5 +1,5 @@
 {
-  "updatedAt": "28.11.2026, 20:41:10",
+  "updatedAt": "29.11.2026, 07:17:50",
   "lolTeam": [
     {
       "playerName": "Sitek",
@@ -19,9 +19,9 @@
         },
         {
           "name": "eGirl from Dream#EUNE",
-          "currentElo": "PLATINUM I (67 LP)",
+          "currentElo": "PLATINUM I (60 LP)",
           "winrate": 46,
-          "games": 143
+          "games": 147
         }
       ]
     },
