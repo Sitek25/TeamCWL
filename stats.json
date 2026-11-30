@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29.11.2026, 21:05:43",
+  "updatedAt": "30.11.2026, 07:57:29",
   "lolTeam": [
     {
       "playerName": "Sitek",
@@ -7,9 +7,9 @@
       "accounts": [
         {
           "name": "Sit3k#Sit3k",
-          "currentElo": "DIAMOND II (23 LP)",
+          "currentElo": "DIAMOND II (44 LP)",
           "winrate": 51,
-          "games": 428
+          "games": 429
         },
         {
           "name": "S1 Siteek#EUNE",
@@ -19,9 +19,9 @@
         },
         {
           "name": "eGirl from Dream#EUNE",
-          "currentElo": "PLATINUM I (60 LP)",
+          "currentElo": "PLATINUM I (36 LP)",
           "winrate": 46,
-          "games": 147
+          "games": 150
         }
       ]
     },
@@ -168,7 +168,7 @@
       },
       "faceit": {
         "level": "Level 6",
-        "elo": 1274,
+        "elo": 1282,
         "kd": "0.91",
         "winrate": "51"
       }
