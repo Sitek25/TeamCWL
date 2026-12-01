@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30.11.2026, 07:57:29",
+  "updatedAt": "1.12.2026, 02:24:35",
   "lolTeam": [
     {
       "playerName": "Sitek",
@@ -207,7 +207,7 @@
       },
       "faceit": {
         "level": "Level 10",
-        "elo": 2065,
+        "elo": 2066,
         "kd": "1.31",
         "winrate": "50"
       }
@@ -246,7 +246,7 @@
       },
       "faceit": {
         "level": "Level 9",
-        "elo": 1783,
+        "elo": 1755,
         "kd": "1.11",
         "winrate": "50"
       }
@@ -259,7 +259,7 @@
       },
       "faceit": {
         "level": "Level 4",
-        "elo": 1003,
+        "elo": 962,
         "kd": "0.71",
         "winrate": "52"
       }
@@ -285,7 +285,7 @@
       },
       "faceit": {
         "level": "Level 8",
-        "elo": 1589,
+        "elo": 1580,
         "kd": "1.17",
         "winrate": "50"
       }
