@@ -1,5 +1,5 @@
 {
-  "updatedAt": "1.12.2026, 02:24:35",
+  "updatedAt": "2.12.2026, 02:35:56",
   "lolTeam": [
     {
       "playerName": "Sitek",
@@ -19,9 +19,9 @@
         },
         {
           "name": "eGirl from Dream#EUNE",
-          "currentElo": "PLATINUM I (36 LP)",
-          "winrate": 46,
-          "games": 150
+          "currentElo": "EMERALD IV (12 LP)",
+          "winrate": 47,
+          "games": 154
         }
       ]
     },
@@ -79,9 +79,9 @@
       "accounts": [
         {
           "name": "VanitasLighto#UwU",
-          "currentElo": "PLATINUM III (27 LP)",
-          "winrate": 53,
-          "games": 55
+          "currentElo": "PLATINUM II (23 LP)",
+          "winrate": 56,
+          "games": 59
         }
       ]
     },
