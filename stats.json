@@ -1,5 +1,5 @@
 {
-  "updatedAt": "4.12.2026, 08:36:34",
+  "updatedAt": "4.12.2026, 21:28:48",
   "lolTeam": [
     {
       "playerName": "Sitek",
@@ -7,9 +7,9 @@
       "accounts": [
         {
           "name": "Sit3k#Sit3k",
-          "currentElo": "DIAMOND II (44 LP)",
+          "currentElo": "DIAMOND II (88 LP)",
           "winrate": 51,
-          "games": 429
+          "games": 433
         },
         {
           "name": "S1 Siteek#EUNE",
@@ -19,9 +19,9 @@
         },
         {
           "name": "eGirl from Dream#EUNE",
-          "currentElo": "EMERALD IV (98 LP)",
+          "currentElo": "EMERALD III (55 LP)",
           "winrate": 49,
-          "games": 177
+          "games": 180
         }
       ]
     },
@@ -79,9 +79,9 @@
       "accounts": [
         {
           "name": "VanitasLighto#UwU",
-          "currentElo": "EMERALD IV (10 LP)",
-          "winrate": 57,
-          "games": 80
+          "currentElo": "EMERALD IV (79 LP)",
+          "winrate": 59,
+          "games": 83
         }
       ]
     },
