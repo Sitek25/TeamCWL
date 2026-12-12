@@ -1,5 +1,5 @@
 {
-  "updatedAt": "11.12.2026, 09:58:47",
+  "updatedAt": "12.12.2026, 06:25:02",
   "lolTeam": [
     {
       "playerName": "Sitek",
@@ -19,9 +19,9 @@
         },
         {
           "name": "eGirl from Dream#EUNE",
-          "currentElo": "EMERALD III (53 LP)",
+          "currentElo": "EMERALD III (51 LP)",
           "winrate": 49,
-          "games": 182
+          "games": 184
         }
       ]
     },
