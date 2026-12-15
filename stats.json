@@ -1,5 +1,5 @@
 {
-  "updatedAt": "14.12.2026, 08:27:47",
+  "updatedAt": "15.12.2026, 10:42:54",
   "lolTeam": [
     {
       "playerName": "Sitek",
@@ -19,9 +19,9 @@
         },
         {
           "name": "eGirl from Dream#EUNE",
-          "currentElo": "EMERALD IV (35 LP)",
+          "currentElo": "EMERALD IV (14 LP)",
           "winrate": 48,
-          "games": 199
+          "games": 200
         }
       ]
     },
@@ -246,8 +246,8 @@
       },
       "faceit": {
         "level": "Level 9",
-        "elo": 1761,
-        "kd": "1.1",
+        "elo": 1800,
+        "kd": "1.11",
         "winrate": "50"
       }
     },
@@ -272,7 +272,7 @@
       },
       "faceit": {
         "level": "Level 3",
-        "elo": 762,
+        "elo": 799,
         "kd": "0.86",
         "winrate": "50"
       }
@@ -285,7 +285,7 @@
       },
       "faceit": {
         "level": "Level 8",
-        "elo": 1670,
+        "elo": 1735,
         "kd": "1.17",
         "winrate": "50"
       }
