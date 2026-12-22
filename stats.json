@@ -1,5 +1,5 @@
 {
-  "updatedAt": "21.12.2026, 15:33:50",
+  "updatedAt": "22.12.2026, 01:10:56",
   "lolTeam": [
     {
       "playerName": "Sitek",
@@ -7,9 +7,9 @@
       "accounts": [
         {
           "name": "Sit3k#Sit3k",
-          "currentElo": "DIAMOND II (29 LP)",
+          "currentElo": "DIAMOND III (87 LP)",
           "winrate": 51,
-          "games": 439
+          "games": 441
         },
         {
           "name": "S1 Siteek#EUNE",
@@ -271,8 +271,8 @@
         "rating": "BRAK"
       },
       "faceit": {
-        "level": "Level 3",
-        "elo": 844,
+        "level": "Level 4",
+        "elo": 924,
         "kd": "0.85",
         "winrate": "50"
       }
