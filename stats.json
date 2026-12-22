@@ -1,5 +1,5 @@
 {
-  "updatedAt": "22.12.2026, 14:40:39",
+  "updatedAt": "22.12.2026, 23:49:43",
   "lolTeam": [
     {
       "playerName": "Sitek",
@@ -272,8 +272,8 @@
       },
       "faceit": {
         "level": "Level 4",
-        "elo": 955,
-        "kd": "0.85",
+        "elo": 985,
+        "kd": "0.86",
         "winrate": "50"
       }
     },
