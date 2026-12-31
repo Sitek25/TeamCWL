@@ -1,5 +1,5 @@
 {
-  "updatedAt": "31.12.2026, 15:01:39",
+  "updatedAt": "1.01.2027, 00:15:27",
   "lolTeam": [
     {
       "playerName": "Sitek",
@@ -7,9 +7,9 @@
       "accounts": [
         {
           "name": "Sit3k#Sit3k",
-          "currentElo": "DIAMOND III (24 LP)",
+          "currentElo": "DIAMOND III (3 LP)",
           "winrate": 50,
-          "games": 444
+          "games": 445
         },
         {
           "name": "S1 Siteek#EUNE",
